@@ -96,6 +96,34 @@
           ]
         },
         {
+          "@type": "HowTo",
+          "name": "How to Clean Your Prompt Offline",
+          "description": "Remove emails, API keys, passwords, and other sensitive data from an AI prompt entirely offline, without uploading anything to a server.",
+          "totalTime": "PT1M",
+          "estimatedCost": {
+            "@type": "MonetaryAmount",
+            "currency": "USD",
+            "value": "0"
+          },
+          "step": [
+            {
+              "@type": "HowToStep",
+              "name": "Paste Raw Info",
+              "text": "Copy any text containing sensitive data like emails, IPs, or API keys and paste it into the input box at cleanmyprompt.com. Nothing is uploaded; the text stays in your browser's memory."
+            },
+            {
+              "@type": "HowToStep",
+              "name": "Real-Time Scrub",
+              "text": "The regex and NLP engine automatically replaces sensitive data with safe placeholders as you type, running entirely client-side."
+            },
+            {
+              "@type": "HowToStep",
+              "name": "Copy the Sanitized Output",
+              "text": "Copy the cleaned text and share it safely with ChatGPT, Claude, Gemini, or any AI assistant, knowing no real data ever left your device."
+            }
+          ]
+        },
+        {
           "@type": "FAQPage",
           "mainEntity": [
             {
@@ -745,7 +773,10 @@
 
         <!-- How It Works -->
         <section class="mb-16 animate-slide-up" style="animation-delay: 0.3s;">
-            <h2 class="text-3xl font-bold text-center mb-10 gradient-text">How It Works</h2>
+            <h2 class="text-3xl font-bold text-center mb-3 gradient-text">How to Clean Your Prompt Offline</h2>
+            <p class="text-sm text-center max-w-2xl mx-auto mb-10" style="color: var(--text-secondary);">
+                Three steps, zero uploads, zero internet required after this page loads. Everything below runs entirely in your browser's memory.
+            </p>
             <div class="grid md:grid-cols-3 gap-8">
                 <!-- Step 1 -->
                 <div class="text-center">
@@ -779,6 +810,45 @@
                     <h3 class="text-xl font-semibold mb-2" style="color: var(--text-primary);">Safe for AI</h3>
                     <p class="text-sm" style="color: var(--text-secondary);">Share your sanitized prompt with AI tools without exposing real credentials.</p>
                 </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="mb-16 animate-slide-up" style="animation-delay: 0.35s;" aria-labelledby="faq-heading">
+            <h2 id="faq-heading" class="text-3xl font-bold text-center mb-10 gradient-text">Frequently Asked Questions</h2>
+            <div class="max-w-3xl mx-auto space-y-3">
+                <details class="glass-effect rounded-xl p-5">
+                    <summary class="cursor-pointer font-semibold" style="color: var(--text-primary);">Is my data sent to any server?</summary>
+                    <p class="mt-3 text-sm" style="color: var(--text-secondary); line-height: 1.6;">No. Clean My Prompt is 100% offline and client-side. All text processing happens in your browser's memory. No data is uploaded, transmitted, or stored on any server. You can even use it offline after the page loads.</p>
+                </details>
+                <details class="glass-effect rounded-xl p-5">
+                    <summary class="cursor-pointer font-semibold" style="color: var(--text-primary);">Is Clean My Prompt GDPR compliant?</summary>
+                    <p class="mt-3 text-sm" style="color: var(--text-secondary); line-height: 1.6;">Yes. Because Clean My Prompt processes all data locally on your device (client-side), no personal data is ever transmitted to our servers, making it fully compliant with GDPR and other data residency requirements. All sanitization happens in your browser's RAM.</p>
+                </details>
+                <details class="glass-effect rounded-xl p-5">
+                    <summary class="cursor-pointer font-semibold" style="color: var(--text-primary);">What types of sensitive data can it detect?</summary>
+                    <p class="mt-3 text-sm" style="color: var(--text-secondary); line-height: 1.6;">Clean My Prompt detects and removes: emails, phone numbers, IP addresses, credit card numbers, SSNs, API keys, passwords, cryptocurrency addresses, personal names (using NLP), URLs, and custom patterns. All detection happens locally in your browser.</p>
+                </details>
+                <details class="glass-effect rounded-xl p-5">
+                    <summary class="cursor-pointer font-semibold" style="color: var(--text-primary);">Does it detect and remove API keys?</summary>
+                    <p class="mt-3 text-sm" style="color: var(--text-secondary); line-height: 1.6;">Yes. Clean My Prompt automatically detects and redacts standard patterns for AWS Keys, OpenAI Keys, GitHub Tokens, Google API Keys, and other common API key formats to prevent accidental leaks in your AI prompts.</p>
+                </details>
+                <details class="glass-effect rounded-xl p-5">
+                    <summary class="cursor-pointer font-semibold" style="color: var(--text-primary);">Can I use it with ChatGPT, Claude, and other AI assistants?</summary>
+                    <p class="mt-3 text-sm" style="color: var(--text-secondary); line-height: 1.6;">Yes! Clean My Prompt works with all AI assistants including ChatGPT, Claude, Gemini, Perplexity, and any other LLM. Simply paste your text, sanitize it, then copy the cleaned version to your AI tool.</p>
+                </details>
+                <details class="glass-effect rounded-xl p-5">
+                    <summary class="cursor-pointer font-semibold" style="color: var(--text-primary);">Does it work in multiple languages?</summary>
+                    <p class="mt-3 text-sm" style="color: var(--text-secondary); line-height: 1.6;">Yes. The NLP-based name detection supports multiple languages including English, German, Spanish, French, and more. The regex patterns work universally for emails, IPs, credit cards, and other data types.</p>
+                </details>
+                <details class="glass-effect rounded-xl p-5">
+                    <summary class="cursor-pointer font-semibold" style="color: var(--text-primary);">Is it really free?</summary>
+                    <p class="mt-3 text-sm" style="color: var(--text-secondary); line-height: 1.6;">Yes, Clean My Prompt is completely free and open source. No hidden fees, no premium tiers, no data collection. It's a privacy tool built for the community.</p>
+                </details>
+                <details class="glass-effect rounded-xl p-5">
+                    <summary class="cursor-pointer font-semibold" style="color: var(--text-primary);">How fast is the sanitization process?</summary>
+                    <p class="mt-3 text-sm" style="color: var(--text-secondary); line-height: 1.6;">Sanitization happens in real-time as you type. The tool processes text instantly using optimized regex patterns and NLP, typically within milliseconds even for large texts.</p>
+                </details>
             </div>
         </section>
 
